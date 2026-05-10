@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProFit Athletics | Premium Sports Gear Manufacturer & Exporter</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#22c55e', // Action green
+                            600: '#16a34a',
+                            700: '#15803d',
+                            900: '#14532d',
+                        },
+                        dark: {
+                            800: '#1f2937',
+                            900: '#111827',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for things Tailwind can't easily do inline */
+        .hero-bg {
+            background-image: linear-gradient(rgba(17, 24, 39, 0.7), rgba(17, 24, 39, 0.8)), url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .product-card:hover .product-img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-md shadow-sm z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="flex items-center gap-2">
+                        <i data-lucide="activity" class="h-8 w-8 text-brand-600"></i>
+                        <span class="font-bold text-2xl text-dark-900 tracking-tight">ProFit<span class="text-brand-600">Athletics</span></span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#home" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Home</a>
+                    <a href="#categories" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Products</a>
+                    <a href="#services" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">OEM/ODM</a>
+                    <a href="#about" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">About Us</a>
+                    <a href="#contact" class="bg-brand-600 hover:bg-brand-700 text-white px-6 py-2.5 rounded-md font-semibold transition-colors shadow-md shadow-brand-500/30">
+                        Get a Quote
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-dark-900 focus:outline-none">
+                        <i data-lucide="menu" class="h-7 w-7"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-lg">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="#home" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md">Home</a>
+                <a href="#categories" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md">Products</a>
+                <a href="#services" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md">OEM/ODM</a>
+                <a href="#about" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md">About Us</a>
+                <a href="#contact" class="block mt-4 text-center bg-brand-600 text-white px-3 py-3 rounded-md font-medium">Get a Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg relative min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full text-center md:text-left">
+            <div class="md:w-2/3 lg:w-1/2">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-brand-100 backdrop-blur-sm border border-white/20 mb-6">
+                    <span class="flex h-2 w-2 relative">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-500"></span>
+                    </span>
+                    <span class="text-sm font-medium tracking-wide">Premium Supplier for US Market</span>
+                </div>
+                
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
+                    Elevate Performance.<br>
+                    <span class="text-brand-500">Source with Confidence.</span>
+                </h1>
+                
+                <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-2xl leading-relaxed">
+                    Your reliable manufacturing partner for high-quality sports & fitness equipment. Specializing in B2B wholesale, OEM, and ODM services with fast shipping to the USA.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#contact" class="flex items-center justify-center gap-2 bg-brand-600 hover:bg-brand-500 text-white px-8 py-4 rounded-md font-bold text-lg transition-all shadow-lg shadow-brand-600/40 transform hover:-translate-y-1">
+                        Request Catalog & Pricing <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#categories" class="flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white backdrop-blur-md border border-white/30 px-8 py-4 rounded-md font-bold text-lg transition-all">
+                        View Products
+                    </a>
+                </div>
+                
+                <div class="mt-12 flex items-center justify-center md:justify-start gap-8 text-gray-400 text-sm font-medium">
+                    <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-brand-500"></i> ISO 9001 Certified</div>
+                    <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-brand-500"></i> Low MOQ</div>
+                    <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-brand-500"></i> Fast US Delivery</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-white" id="about">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-brand-600 font-semibold tracking-wide uppercase text-sm mb-2">Why Partner With Us</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-dark-900">Your Advantage in the Sports Market</h3>
+                <div class="w-20 h-1 bg-brand-500 mx-auto mt-6 rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                <!-- Feature 1 -->
+                <div class="p-6 bg-gray-50 rounded-xl border border-gray-100 hover:shadow-xl transition-shadow duration-300 group">
+                    <div class="w-14 h-14 bg-brand-100 text-brand-600 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="shield-check" class="w-7 h-7"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark-900 mb-3">Premium Quality</h4>
+                    <p class="text-gray-600 leading-relaxed">Rigorous QC processes ensure every product meets US safety and performance standards.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="p-6 bg-gray-50 rounded-xl border border-gray-100 hover:shadow-xl transition-shadow duration-300 group">
+                    <div class="w-14 h-14 bg-brand-100 text-brand-600 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="truck" class="w-7 h-7"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark-900 mb-3">Efficient Logistics</h4>
+                    <p class="text-gray-600 leading-relaxed">Optimized shipping routes to the USA, including DDP options to minimize your hassle.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="p-6 bg-gray-50 rounded-xl border border-gray-100 hover:shadow-xl transition-shadow duration-300 group">
+                    <div class="w-14 h-14 bg-brand-100 text-brand-600 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="settings" class="w-7 h-7"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark-900 mb-3">Custom OEM/ODM</h4>
+                    <p class="text-gray-600 leading-relaxed">Turn your concepts into reality with our experienced R&D team and flexible manufacturing.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="p-6 bg-gray-50 rounded-xl border border-gray-100 hover:shadow-xl transition-shadow duration-300 group">
+                    <div class="w-14 h-14 bg-brand-100 text-brand-600 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="headphones" class="w-7 h-7"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark-900 mb-3">24/7 Support</h4>
+                    <p class="text-gray-600 leading-relaxed">Dedicated account managers providing seamless communication without language barriers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="py-24 bg-gray-50" id="categories">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div class="mb-6 md:mb-0">
+                    <h2 class="text-brand-600 font-semibold tracking-wide uppercase text-sm mb-2">Our Capabilities</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold text-dark-900 max-w-2xl">High-Performance Equipment Categories</h3>
+                </div>
+                <a href="#contact" class="text-brand-600 font-semibold flex items-center gap-1 hover:text-brand-800 transition-colors group">
+                    Download Full Catalog <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Category 1 -->
+                <div class="product-card group relative bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-300">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fitness Equipment" class="product-img w-full h-full object-cover transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-6">
+                            <h4 class="text-2xl font-bold text-white mb-1">Fitness & Gym</h4>
+                            <p class="text-gray-300 text-sm">Dumbbells, Resistance Bands, Yoga Mats</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start gap-2 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500 shrink-0"></i> Commercial & Home Gym grades</li>
+                            <li class="flex items-start gap-2 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500 shrink-0"></i> Custom branding available</li>
+                        </ul>
+                        <a href="#contact" class="block w-full text-center border border-brand-500 text-brand-600 hover:bg-brand-50 py-3 rounded-md font-semibold transition-colors">Inquire Now</a>
+                    </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="product-card group relative bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-300">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Team Sports" class="product-img w-full h-full object-cover transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-6">
+                            <h4 class="text-2xl font-bold text-white mb-1">Team Sports</h4>
+                            <p class="text-gray-300 text-sm">Basketballs, Soccer Balls, Training Cones</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start gap-2 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500 shrink-0"></i> Official size & weight options</li>
+                            <li class="flex items-start gap-2 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500 shrink-0"></i> High durability materials</li>
+                        </ul>
+                        <a href="#contact" class="block w-full text-center border border-brand-500 text-brand-600 hover:bg-brand-50 py-3 rounded-md font-semibold transition-colors">Inquire Now</a>
+                    </div>
+                </div>
+
+                <!-- Category 3 -->
+                <div class="product-card group relative bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-300">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1514986888952-8cd320577b68?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Outdoor Gear" class="product-img w-full h-full object-cover transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-6">
+                            <h4 class="text-2xl font-bold text-white mb-1">Outdoor & Agility</h4>
+                            <p class="text-gray-300 text-sm">Jump Ropes, Agility Ladders, Protective Gear</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start gap-2 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500 shrink-0"></i> Weather-resistant designs</li>
+                            <li class="flex items-start gap-2 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500 shrink-0"></i> Packaging ready for retail</li>
+                        </ul>
+                        <a href="#contact" class="block w-full text-center border border-brand-500 text-brand-600 hover:bg-brand-50 py-3 rounded-md font-semibold transition-colors">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Banner -->
+    <section class="py-20 bg-dark-900 text-white relative overflow-hidden" id="services">
+        <!-- Abstract background pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"/></pattern></defs>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+            </svg>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-brand-500 font-semibold tracking-wide uppercase text-sm mb-2">Private Label Solutions</h2>
+                    <h3 class="text-3xl md:text-5xl font-bold mb-6">Your Brand.<br>Our Manufacturing.</h3>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                        We don't just sell products; we build brands. From conceptual design to final retail packaging, our end-to-end OEM/ODM services help US businesses scale effortlessly.
+                    </p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center gap-4 bg-white/5 p-4 rounded-lg border border-white/10">
+                            <div class="bg-brand-500/20 p-3 rounded-full text-brand-400">
+                                <i data-lucide="pen-tool" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Custom Logo & Packaging</h4>
+                                <p class="text-sm text-gray-400">Make it uniquely yours with retail-ready boxing.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 bg-white/5 p-4 rounded-lg border border-white/10">
+                            <div class="bg-brand-500/20 p-3 rounded-full text-brand-400">
+                                <i data-lucide="box" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Mold Development</h4>
+                                <p class="text-sm text-gray-400">Have a new idea? We can prototype and mass-produce it.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Manufacturing Facility" class="rounded-2xl shadow-2xl relative z-10 border border-gray-800">
+                    <!-- Decorative element -->
+                    <div class="absolute -bottom-6 -right-6 w-full h-full border-2 border-brand-500 rounded-2xl z-0 hidden md:block"></div>
+                    
+                    <!-- Stats badge -->
+                    <div class="absolute -top-8 -left-8 bg-white text-dark-900 p-6 rounded-xl shadow-xl z-20 hidden md:block">
+                        <div class="text-4xl font-extrabold text-brand-600 mb-1">10+</div>
+                        <div class="font-bold text-sm uppercase tracking-wide">Years Exp.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Inquiry Section -->
+    <section class="py-24 bg-white" id="contact">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-brand-50 rounded-3xl overflow-hidden shadow-sm border border-brand-100">
+                <div class="grid grid-cols-1 lg:grid-cols-5">
+                    <!-- Contact Info -->
+                    <div class="lg:col-span-2 bg-brand-600 p-10 text-white flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-3xl font-bold mb-4">Start Your Project</h3>
+                            <p class="text-brand-100 mb-10 leading-relaxed">Fill out the form to request our latest catalog, get a quote, or discuss your custom manufacturing needs. Our team usually responds within 12 hours.</p>
+                            
+                            <div class="space-y-6">
+                                <div class="flex items-start gap-4">
+                                    <i data-lucide="mail" class="w-6 h-6 text-brand-200 mt-1"></i>
+                                    <div>
+                                        <h4 class="font-semibold text-brand-100 text-sm">Email Us</h4>
+                                        <p class="font-medium">sales@profitathletics.com</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4">
+                                    <i data-lucide="message-square" class="w-6 h-6 text-brand-200 mt-1"></i>
+                                    <div>
+                                        <h4 class="font-semibold text-brand-100 text-sm">WhatsApp / WeChat</h4>
+                                        <p class="font-medium">+86 138 XXXX XXXX</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4">
+                                    <i data-lucide="clock" class="w-6 h-6 text-brand-200 mt-1"></i>
+                                    <div>
+                                        <h4 class="font-semibold text-brand-100 text-sm">Response Time</h4>
+                                        <p class="font-medium">Within 12 Hours</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Form -->
+                    <div class="lg:col-span-3 p-10 md:p-12">
+                        <form action="#" method="POST" class="space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name *</label>
+                                    <input type="text" id="name" name="name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition-all" placeholder="John Doe" required>
+                                </div>
+                                <div>
+                                    <label for="company" class="block text-sm font-medium text-gray-700 mb-1">Company Name</label>
+                                    <input type="text" id="company" name="company" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition-all" placeholder="Acme Sports LLC">
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Work Email *</label>
+                                    <input type="email" id="email" name="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition-all" placeholder="john@example.com" required>
+                                </div>
+                                <div>
+                                    <label for="interest" class="block text-sm font-medium text-gray-700 mb-1">Interested In</label>
+                                    <select id="interest" name="interest" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition-all bg-white">
+                                        <option value="catalog">Request Catalog</option>
+                                        <option value="fitness">Fitness Equipment</option>
+                                        <option value="team">Team Sports Gear</option>
+                                        <option value="oem">OEM/Custom Project</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Project Details / Requirements *</label>
+                                <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition-all resize-none" placeholder="Please describe your needs, estimated quantity (MOQ), and delivery location..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="w-full bg-dark-900 hover:bg-black text-white font-bold py-4 rounded-lg transition-colors flex justify-center items-center gap-2">
+                                Send Inquiry <i data-lucide="send" class="w-5 h-5"></i>
+                            </button>
+                            <p class="text-xs text-center text-gray-500 mt-4">Your information is secure. We never sell your data.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-900 pt-16 pb-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <a href="#" class="flex items-center gap-2 mb-4">
+                        <i data-lucide="activity" class="h-6 w-6 text-brand-500"></i>
+                        <span class="font-bold text-xl text-white tracking-tight">ProFit<span class="text-brand-500">Athletics</span></span>
+                    </a>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Your trusted manufacturing partner for premium sports and fitness equipment, serving brands and wholesalers across the USA.
+                    </p>
+                    <!-- Social Links placeholder -->
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-sm">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-brand-400 text-sm transition-colors">Home</a></li>
+                        <li><a href="#categories" class="text-gray-400 hover:text-brand-400 text-sm transition-colors">Products</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-brand-400 text-sm transition-colors">OEM Services</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-brand-400 text-sm transition-colors">Company Profile</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-sm">Categories</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-brand-400 text-sm transition-colors">Fitness & Yoga</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-brand-400 text-sm transition-colors">Strength Training</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-brand-400 text-sm transition-colors">Team Sports</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-brand-400 text-sm transition-colors">Outdoor Recreation</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-sm">Contact</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-start gap-2"><i data-lucide="map-pin" class="w-4 h-4 mt-0.5 shrink-0 text-brand-500"></i> Manufacturing Hub, Export District</li>
+                        <li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 shrink-0 text-brand-500"></i> +86 138 XXXX XXXX</li>
+                        <li class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 shrink-0 text-brand-500"></i> sales@profitathletics.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm mb-4 md:mb-0">
+                    &copy; 2024 ProFit Athletics Mfg. All rights reserved.
+                </p>
+                <div class="flex space-x-6 text-sm">
+                    <a href="#" class="text-gray-500 hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-500 hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Navbar background on scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 10) {
+                navbar.classList.add('shadow-sm');
+                navbar.classList.replace('bg-white/95', 'bg-white');
+            } else {
+                navbar.classList.remove('shadow-sm');
+                navbar.classList.replace('bg-white', 'bg-white/95');
+            }
+        });
+        
+        // Prevent form submission for demo
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button[type="submit"]');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<i data-lucide="check" class="w-5 h-5"></i> Inquiry Sent!';
+            btn.classList.add('bg-brand-500');
+            lucide.createIcons();
+            
+            setTimeout(() => {
+                btn.innerHTML = originalText;
+                btn.classList.remove('bg-brand-500');
+                this.reset();
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
